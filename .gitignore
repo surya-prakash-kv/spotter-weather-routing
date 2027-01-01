@@ -17,3 +17,7 @@ frontend/dist/
 
 # IDE
 .vscode/
+
+# Django
+db.sqlite3
+backend/staticfiles/
